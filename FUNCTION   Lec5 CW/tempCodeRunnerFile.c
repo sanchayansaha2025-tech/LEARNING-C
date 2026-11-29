@@ -1,0 +1,1 @@
+printf("Highest Common Factor = %d ",gcd);
